@@ -1,0 +1,33 @@
+name: SmpCoreBuild
+version: ${project.version}
+main: com.budkabudka.smpcorebuild.SmpCoreBuildPlugin
+api-version: '1.21'
+author: BudkaBudka
+description: Core SMP building protection with chunk claims and member access levels
+commands:
+  claim:
+    description: Manage chunk claims and members
+    usage: /claim <info|trust|untrust|members>
+    permission: smpclaim.use
+  unclaim:
+    description: Unclaim the chunk you are standing in
+    usage: /unclaim
+    permission: smpclaim.use
+  claimbypass:
+    description: Toggle admin claim bypass
+    usage: /claimbypass
+    permission: smpclaim.bypass
+  claimadmin:
+    description: Admin claim tools
+    usage: /claimadmin <unclaim|setowner>
+    permission: smpclaim.admin
+permissions:
+  smpclaim.use:
+    description: Use claim info and member management
+    default: true
+  smpclaim.bypass:
+    description: Bypass claim protection
+    default: op
+  smpclaim.admin:
+    description: Force unclaim and set owner
+    default: op

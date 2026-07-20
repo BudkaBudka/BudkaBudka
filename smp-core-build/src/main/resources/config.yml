@@ -1,0 +1,40 @@
+# Soft claim becomes hard after this many owned blocks in the chunk
+soft-claim-block-threshold: 5
+
+# Soft claims expire if threshold is not met within this many seconds
+soft-claim-timeout-seconds: 600
+
+# Bypass placements do not create ownership or claims
+bypass-records-ownership: false
+
+messages:
+  prefix: "<gray>[<gold>Claim</gold>]</gray> "
+  no-permission: "<red>You do not have permission.</red>"
+  place-denied: "<red>You cannot place blocks in <yellow>%owner%</yellow>'s claim.</red>"
+  break-denied: "<red>You cannot break blocks placed by <yellow>%owner%</yellow>.</red>"
+  container-denied: "<red>You do not have container access in this claim.</red>"
+  bucket-denied: "<red>You cannot use buckets in <yellow>%owner%</yellow>'s claim.</red>"
+  claim-info-none: "<yellow>This chunk is not claimed.</yellow>"
+  claim-info: "<green>Claim owner:</green> <yellow>%owner%</yellow> <gray>(%status%, %blocks% blocks)</gray>"
+  trusted: "<green>Trusted <yellow>%player%</yellow> as <aqua>%level%</aqua>.</green>"
+  untrusted: "<green>Removed <yellow>%player%</yellow> from this claim.</green>"
+  trusted-notify: "<green>%actor%</green> trusted you as <aqua>%level%</aqua> in chunk <yellow>%chunk%</yellow>."
+  untrusted-notify: "<red>%actor%</red> removed you from claim <yellow>%chunk%</yellow>."
+  level-changed-notify: "<green>%actor%</green> changed your access to <aqua>%level%</aqua> in chunk <yellow>%chunk%</yellow>."
+  not-owner: "<red>Only the claim owner can do that.</red>"
+  no-claim: "<red>This chunk is not claimed.</red>"
+  unclaimed: "<green>Chunk unclaimed.</green>"
+  bypass-on: "<green>Claim bypass enabled.</green>"
+  bypass-off: "<yellow>Claim bypass disabled.</yellow>"
+  player-not-found: "<red>Player not found.</red>"
+  invalid-level: "<red>Level must be builder, container, or trusted.</red>"
+  cannot-trust-self: "<red>You already own this claim.</red>"
+  set-owner: "<green>Set claim owner to <yellow>%player%</yellow>.</green>"
+
+titles:
+  claimed:
+    title: "<gold>Chunk claimed</gold>"
+    subtitle: "<yellow>%owner%</yellow>"
+  unclaimed:
+    title: "<gray>Chunk unclaimed</gray>"
+    subtitle: "<yellow>%chunk%</yellow>"
