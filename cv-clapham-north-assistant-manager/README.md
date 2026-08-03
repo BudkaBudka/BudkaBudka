@@ -12,6 +12,7 @@ https://harri.com/theclaphamnorth-careers/job/2774318-assistant-manager
 | `Serghei_Budeanu_Cover_Letter.pdf` | Matching cover letter |
 | `Serghei_Budeanu_CV.html` | Editable source for the CV |
 | `Serghei_Budeanu_Cover_Letter.html` | Editable source for the cover letter |
+| `Serghei_Budeanu_CV.txt` | Plain-text copy for quick edits |
 
 ## Before you submit
 
